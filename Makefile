@@ -3,7 +3,9 @@ CC		= cc
 CFLAGS	= -Wall -Werror
 LIBFT	= libft/libft.a
 SRCS	= 	ft_printf.c \
-			print_functions1.c
+			print_functions1.c \
+			print_functions2.c
+
 
 OBJS	= $(SRCS:.c=.o)
 
