@@ -1,6 +1,6 @@
 #include "ft_printf.h"
 
-static char convert(unsigned int i)
+static char	convert(unsigned int i)
 {
 	char	c;
 	int		digit;
@@ -10,7 +10,7 @@ static char convert(unsigned int i)
 	return (c);
 }
 
-static int count_len(unsigned int i)
+static int	count_len(unsigned int i)
 {
 	int	count;
 

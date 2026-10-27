@@ -22,7 +22,7 @@ static int	convert(char type, va_list *ap)
 	// else if (type == '%')
 	// 	result = print_percent_sign(va_arg(*ap, int));
 	if (result < 0)
-			return (-1);
+		return (-1);
 	count += result;
 	return (count);
 }
@@ -54,7 +54,7 @@ static int	process(const char *format, va_list *ap)
 	return (count);
 }
 
-int ft_printf(const char *format, ...)
+int	ft_printf(const char *format, ...)
 {
 	va_list	ap;
 	int		result;
