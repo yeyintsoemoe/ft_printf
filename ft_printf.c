@@ -2,10 +2,8 @@
 
 static int	convert(char type, va_list *ap)
 {
-	int	count;
 	int	result;
 
-	count = 0;
 	result = 0;
 	if (type == 'c')
 		result = print_char((char)va_arg(*ap, int));
@@ -19,12 +17,11 @@ static int	convert(char type, va_list *ap)
 		result = print_unsigned_decimal(va_arg(*ap, unsigned int));
 	else if (type == 'x' || type == 'X')
 		result = print_hex(va_arg(*ap, unsigned int), type);
-	// else if (type == '%')
-	// 	result = print_percent_sign(va_arg(*ap, int));
-	if (result < 0)
-		return (-1);
-	count += result;
-	return (count);
+	else if (type == '%')
+		result = print_char('%');
+	else
+		result = print_char((char)va_arg(*ap, int));
+	return (result);
 }
 
 static int	process(const char *format, va_list *ap)
@@ -40,7 +37,7 @@ static int	process(const char *format, va_list *ap)
 		if (format[i] == '%')
 		{
 			if (!format[i + 1])
-				return (count);
+				return (-1);
 			i++;
 			result = convert(format[i], ap);
 		}

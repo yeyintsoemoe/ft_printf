@@ -6,8 +6,6 @@
 # include <limits.h>
 # include "libft/libft.h"
 
-# include <stdio.h>
-
 int	ft_printf(const char *format, ...);
 
 int	print_char(char c);

@@ -58,6 +58,8 @@ int	print_address(void *ptr)
 	int	prefix;
 	int	digits;
 
+	if (!ptr)
+		return (write(1, "(nil)", 5));
 	prefix = write(1, "0x", 2);
 	if (prefix < 0)
 		return (-1);

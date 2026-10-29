@@ -1,6 +1,6 @@
 NAME	= libftprintf.a
 CC		= cc
-CFLAGS	= -Wall -Werror
+CFLAGS	= -Wall -Werror -Wextra
 LIBFT	= libft/libft.a
 SRCS	= 	ft_printf.c \
 			print_string.c \
