@@ -20,7 +20,7 @@ static int	convert(char type, va_list *ap)
 	else if (type == '%')
 		result = print_char('%');
 	else
-		result = print_char((char)va_arg(*ap, int));
+		return (-1);
 	return (result);
 }
 

@@ -20,8 +20,7 @@ static int	count_len(unsigned int i)
 		count++;
 		i /= 10;
 	}
-	if (i >= 0 && i < 10)
-		count++;
+	count++;
 	return (count);
 }
 
